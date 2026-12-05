@@ -1,0 +1,6 @@
+{
+  "appId": "de.nachtfalke.game",
+  "appName": "Nachtfalke",
+  "webDir": "dist",
+  "android": {"backgroundColor": "#0b0a09"}
+}
