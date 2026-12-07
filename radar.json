@@ -1,18 +1,18 @@
 {
-  "kw": "KW 49 / 2026",
-  "stand": "2026-11-30T05:59:09Z",
+  "kw": "KW 50 / 2026",
+  "stand": "2026-12-07T06:30:00Z",
   "top3": [
     {
-      "name": "Café Parkblick, Bad Dürkheim",
-      "grund": "Seit Mo. 23.11. unter neuen Pächtern im städtischen Kurpark-Café geöffnet, die Stadt hat 60.000 Euro investiert. In der ersten Woche werden die Lieferanten noch festgelegt – jetzt vorstellen."
-    },
-    {
-      "name": "Weinrefugium, Bad Dürkheim-Seebach",
-      "grund": "Eröffnung am 17.12.2026, also in gut zwei Wochen (Nachfolger Käsbüro). Umbau und Sortimentsplanung laufen gerade – idealer Zeitpunkt vor dem Start."
-    },
-    {
       "name": "Motorworld Inn Restaurant, Hockenheim",
-      "grund": "Start war für 21.11. geplant, ca. 200 Plätze, ganzjährig. Die Eröffnung ist noch nicht bestätigt – anrufen, Stand erfragen und Termin anbieten."
+      "grund": "Eröffnung ist jetzt bestätigt (seit 21.11.), über 200 Plätze, ganzjährig. Die ersten Wochen laufen – jetzt Termin anbieten, bevor sich der Lieferantenmix festsetzt."
+    },
+    {
+      "name": "Nochi, Wiesloch",
+      "grund": "Neues asiatisches Restaurant in der Heidelberger Straße 61, laut RNZ (04.12.) gerade eröffnet. Frischer Betrieb – sofort vorstellen."
+    },
+    {
+      "name": "Lindbergh Restaurant & Blue Tower, Mannheim",
+      "grund": "Kultlocation am City Airport mit neuem Pächter, Ziel ist eine Öffnung im Dezember mit Silvesterparty. Lieferanten werden genau jetzt ausgewählt."
     }
   ],
   "leads": [
@@ -22,11 +22,11 @@
       "teilgebiet": "Rhein-Neckar",
       "art": "Erlebnisrestaurant (à la carte)",
       "kategorie": "neu",
-      "datum": "Start geplant 21.11.2026 (Eröffnung weiter nicht bestätigt)",
+      "datum": "eröffnet 21.11.2026 (bestätigt)",
       "potenzial": "hoch",
-      "notiz": "UPDATE KW 49: Auch eine Woche nach dem geplanten Start keine Bestätigung im Netz gefunden – telefonisch nachfragen, ob der Betrieb läuft. Ca. 200 Plätze, ganzjährig; das Hotel (bisher Motodrom) folgt laut Plan im 2. Quartal 2027.",
-      "quelle": "https://www.tageskarte.io/hotellerie/detail/neue-motorworld-hockenheimring-mit-hotel-gastronomie-und-eventflaechen.html",
-      "adresse": "Hockenheimring, Hockenheim"
+      "notiz": "JETZT ERÖFFNET: Eröffnung am Hockenheimring bestätigt (Motorsport XL, 27.11.2026). Über 200 Plätze, Steaks, Burger, Pasta, Pinsa, regionale Küche; im früheren Hotel Motodrom, Hotel folgt Q2 2027.",
+      "quelle": "https://www.motorsport-xl.de/news/2026/Sonstiges/Motorworld-Inn-Restaurant-am-Hockenheimring-ist-eroeffnet-61904.html",
+      "adresse": "Am Motodrom 1, 68766 Hockenheim"
     },
     {
       "name": "KFC an den Planken (4. Standort)",
@@ -36,7 +36,7 @@
       "kategorie": "neu",
       "datum": "eröffnet Di. 17.11.2026",
       "potenzial": "mittel",
-      "notiz": "NEU. Viertes KFC in Mannheim, ca. 78 Plätze, betrieben von einem Franchisepartner. Kernsortiment meist über Systemlieferant – Chance eher bei Ergänzungs-/Non-Food-Bedarf.",
+      "notiz": "Bekannt aus KW 49. Viertes KFC in Mannheim, ca. 78 Plätze, betrieben von einem Franchisepartner. Kernsortiment meist über Systemlieferant – Chance eher bei Ergänzungs-/Non-Food-Bedarf.",
       "quelle": "https://www.hogapage.de/nachrichten/wirtschaft/gastronomie/city-lage-im-visier-kfc-plant-100-neue-restaurants/",
       "adresse": "O6 2, 68161 Mannheim"
     },
@@ -96,9 +96,45 @@
       "kategorie": "neu",
       "datum": "eröffnet Nov. 2026 (genaues Datum unklar)",
       "potenzial": "mittel",
-      "notiz": "NEU. New-York-Pastrami-Sandwiches im Stadthaus N1, in der früheren Subway-Fläche, still eröffnet. Fleisch- und aufschnittlastiges Sortiment.",
+      "notiz": "Bekannt aus KW 49. New-York-Pastrami-Sandwiches im Stadthaus N1, in der früheren Subway-Fläche, still eröffnet. Fleisch- und aufschnittlastiges Sortiment.",
       "quelle": "https://www.mannheim24.de/mannheim/monnem-deli-new-york-stadthaus-n1-neueroeffnung-pastrami-sandwich-94603152.html",
       "adresse": "Stadthaus N1, Mannheim"
+    },
+    {
+      "name": "Premier Inn City Quadratestadt",
+      "ort": "Mannheim",
+      "teilgebiet": "Rhein-Neckar",
+      "art": "Hotel",
+      "kategorie": "neu",
+      "datum": "eröffnet 27.11.2026",
+      "potenzial": "mittel",
+      "notiz": "JETZT ERÖFFNET: Zweites Premier Inn in Mannheim, 195 Zimmer (32 Plus-Zimmer), Frühstücksgastronomie. Systemhotel – Einkauf oft zentral, Ergänzungssortiment anfragen.",
+      "quelle": "https://www.tageskarte.io/hotellerie/detail/premier-inn-eroeffnet-77-hotel-in-deutschland.html",
+      "adresse": "T1 5-10, 68161 Mannheim"
+    },
+    {
+      "name": "Nochi",
+      "ort": "Wiesloch",
+      "teilgebiet": "Rhein-Neckar",
+      "art": "Restaurant (asiatisch)",
+      "kategorie": "neu",
+      "datum": "eröffnet (Bericht 04.12.2026)",
+      "potenzial": "hoch",
+      "notiz": "NEU. Asiatisches Restaurant in der Heidelberger Straße 61, im früheren „Stoll's Café und Restaurant“ (seit Herbst leer). Gerade gestartet.",
+      "quelle": "https://www.rnz.de/region/rhein-neckar_artikel,-Wiesloch-Neues-Restaurant-Nochi-setzt-auf-asiatische-Vielfalt-_arid,2502545.html",
+      "adresse": "Heidelberger Straße 61, 69168 Wiesloch"
+    },
+    {
+      "name": "Essential by Dorint Mannheim Taylor Park",
+      "ort": "Mannheim",
+      "teilgebiet": "Rhein-Neckar",
+      "art": "Hotel mit Restaurant",
+      "kategorie": "neu",
+      "datum": "Okt. 2026 (geplant; Bar ab Jan. 2027)",
+      "potenzial": "mittel",
+      "notiz": "NEU im Radar. 141 Zimmer, Restaurant, Kooperation mit Palazzo-Dinnershow; Bar Taylor95 ab Januar 2027. Kette, aber Bar-Start = Anlass für Kontakt.",
+      "quelle": "https://www.hogapage.de/nachrichten/wirtschaft/hotellerie/dorint-er%C3%B6ffnet-neues-essential-hotel-in-mannheim/",
+      "adresse": null
     },
     {
       "name": "Café Sophie'sche",
@@ -113,6 +149,18 @@
       "adresse": "Siegfriedstraße 55-57, Bürstadt"
     },
     {
+      "name": "KFC (Drive-in, B426)",
+      "ort": "Pfungstadt",
+      "teilgebiet": "Bergstraße/Ried",
+      "art": "Systemgastronomie",
+      "kategorie": "neu",
+      "datum": "eröffnet 26.11.2026",
+      "potenzial": "mittel",
+      "notiz": "JETZT ERÖFFNET: Gemeinsamer Standort von KFC, Pizza Hut und Taco Bell mit Drive-Thru und Schnellladepark. Gebietsrand Nord. Systemgastronomie, Kernsortiment meist über Systemlieferanten.",
+      "quelle": "https://www.tageskarte.io/gastronomie/detail/kfc-pizza-hut-und-taco-bell-eroeffnen-gemeinsamen-standort-in-pfungstadt.html",
+      "adresse": null
+    },
+    {
       "name": "Zum Poseidon – Clubheim (Geschwister Arena)",
       "ort": "Worms",
       "teilgebiet": "Worms/Frankenthal",
@@ -120,7 +168,7 @@
       "kategorie": "neu",
       "datum": "Start angekündigt 04.11.2026",
       "potenzial": "mittel",
-      "notiz": "NEU. Die Geschwister Arena (vorher „Presto Presto“ in der Innenstadt) betreiben das frisch renovierte Clubheim des Schwimmclubs Poseidon mit mediterraner Küche. Ob der Termin gehalten wurde, vor Anruf prüfen.",
+      "notiz": "Bekannt aus KW 49. Die Geschwister Arena (vorher „Presto Presto“ in der Innenstadt) betreiben das frisch renovierte Clubheim des Schwimmclubs Poseidon mit mediterraner Küche. Ob der Termin gehalten wurde, vor Anruf prüfen.",
       "quelle": "https://www.poseidon-worms.de/gaststaette",
       "adresse": "Carl-Villinger-Straße 47, Worms"
     },
@@ -156,7 +204,7 @@
       "kategorie": "neu",
       "datum": "eröffnet 10.11.2026 (nachgetragen)",
       "potenzial": "mittel",
-      "notiz": "NEU im Radar (nachgetragen). Neuer Betreiber in der Vereinsgaststätte des TSV Eppstein, zieht aus Mutterstadt um. Vereinsheim mit Feiern und Veranstaltungen – möglicher Mengenkunde.",
+      "notiz": "Bekannt aus KW 49. Neuer Betreiber in der Vereinsgaststätte des TSV Eppstein, zieht aus Mutterstadt um. Vereinsheim mit Feiern und Veranstaltungen – möglicher Mengenkunde.",
       "quelle": "https://www.neueroeffnung.info/frankenthal/ebbes-restaurant",
       "adresse": "Ernst-Moritz-Arndt-Straße 11, 67227 Frankenthal"
     },
@@ -168,7 +216,7 @@
       "kategorie": "neu",
       "datum": "eröffnet 25.10.2026 (nachgetragen)",
       "potenzial": "mittel",
-      "notiz": "NEU im Radar (nachgetragen). Italiener im ehemaligen „Antica Roma“. Erste Wochen vorbei – Lieferantenmix steht, aber oft noch offen für Ergänzungen.",
+      "notiz": "Bekannt aus KW 49. Italiener im ehemaligen „Antica Roma“. Erste Wochen vorbei – Lieferantenmix steht, aber oft noch offen für Ergänzungen.",
       "quelle": "https://www.neueroeffnung.info/speyer/olivia-restaurant",
       "adresse": null
     },
@@ -202,9 +250,9 @@
       "teilgebiet": "Vorderpfalz",
       "art": "Restaurant (pfälzisch)",
       "kategorie": "neu",
-      "datum": "Wiedereröffnung geplant Okt. 2026 (Status prüfen)",
-      "potenzial": "mittel",
-      "notiz": "Bekannt aus KW 47. Pfälzisches Restaurant im ehemaligen Gasthaus „Zum Engel“. Ob schon geöffnet, weiter unbestätigt.",
+      "datum": "Wiedereröffnung 05.12.2026 (laut Eröffnungsportal, unbestätigt)",
+      "potenzial": "hoch",
+      "notiz": "UPDATE: Neuer Termin 05.12.2026 im Eröffnungsportal gelistet. Pfälzisches Restaurant im ehemaligen Gasthaus „Zum Engel“ – gerade gestartet, jetzt anrufen.",
       "quelle": "https://www.neueroeffnung.info/roemerberg/zwei-reben-restaurant",
       "adresse": null
     },
@@ -216,8 +264,32 @@
       "kategorie": "neu",
       "datum": "eröffnet Mo. 23.11.2026",
       "potenzial": "hoch",
-      "notiz": "NEU. Neue Pächter Corinna und Zmnako Hama Javer führen das Kurpark-Café seit 23.11. unter dem Namen Parkblick. Die Stadt hat rund 60.000 Euro in Gebäude und Konzept investiert. Erste Betriebswoche – Lieferanten werden gerade eingespielt.",
+      "notiz": "Bekannt aus KW 49. Neue Pächter Corinna und Zmnako Hama Javer führen das Kurpark-Café seit 23.11. unter dem Namen Parkblick. Die Stadt hat rund 60.000 Euro in Gebäude und Konzept investiert. Seit zwei Wochen geöffnet – Lieferanten werden gerade eingespielt.",
       "quelle": "https://www.wochenblatt-reporter.de/bad-duerkheim/c-lokales/neueroeffnung-im-kurpark-caf-parkblick-mit-neuem-konzept_a951941",
+      "adresse": null
+    },
+    {
+      "name": "7 Raben",
+      "ort": "Bad Dürkheim",
+      "teilgebiet": "Vorderpfalz",
+      "art": "Restaurant (Traditionslokal)",
+      "kategorie": "neu",
+      "datum": "Neustart, Datum unklar (Bericht ca. Ende Nov. 2026)",
+      "potenzial": "mittel",
+      "notiz": "NEU. Traditionslokal im Jägerthal startet nach Zwangspause (Behörden, Personal) neu, mit neuem Koch. Details hinter Bezahlschranke (Rheinpfalz Plus).",
+      "quelle": "https://www.rheinpfalz.de/lokal/bad-duerkheim_artikel,-nach-zwangspause-d%C3%BCrkheimer-traditionslokal-startet-neu-_arid,5939533.html",
+      "adresse": null
+    },
+    {
+      "name": "Gasthaus zum Halbmond",
+      "ort": "Speyer",
+      "teilgebiet": "Vorderpfalz",
+      "art": "Gasthaus",
+      "kategorie": "neu",
+      "datum": "eröffnet, Datum unklar (Bericht ca. Okt./Nov. 2026)",
+      "potenzial": "mittel",
+      "notiz": "NEU im Radar. Neue Pächter Selina Impertro und Arianit Shaquiri mit Koch Martin Eichstetter im Fachwerkhaus von 1702 (Altstadt). Details hinter Bezahlschranke.",
+      "quelle": "https://www.rheinpfalz.de/lokal/speyer_artikel,-auftakt-in-der-altstadt-gasthaus-zum-halbmond-er%C3%B6ffnet-mit-neuen-p%C3%A4chtern-_arid,5902976.html",
       "adresse": null
     },
     {
@@ -226,9 +298,9 @@
       "teilgebiet": "Rhein-Neckar",
       "art": "Schul-/Kitaverpflegung (Ausschreibung)",
       "kategorie": "gv",
-      "datum": "Angebotsfrist 01.12.2026 (morgen)",
+      "datum": "Angebotsfrist 01.12.2026 abgelaufen",
       "potenzial": "hoch",
-      "notiz": "UPDATE: Angebotsfrist läuft morgen (01.12.2026) ab. Danach den Zuschlag verfolgen und den gewinnenden Caterer gezielt ansprechen. Wertung 60 % Preis, 20 % Qualität.",
+      "notiz": "UPDATE: Frist ist abgelaufen. Jetzt den Zuschlag verfolgen und den gewinnenden Caterer gezielt ansprechen.",
       "quelle": "https://tendigo.de/ausschreibung/mittagsverpflegung-fuer-den-staedtischen-kindergarten-spatze-359ad18411",
       "adresse": null
     },
@@ -276,7 +348,7 @@
       "kategorie": "gv",
       "datum": "Datum unklar (Förderung bewilligt Nov. 2026)",
       "potenzial": "mittel",
-      "notiz": "NEU. Signal: Förderzusage 300.000 € (Bericht 11.11.2026). 45 stationäre Pflegeplätze + 10 Wohnungen Betreutes Wohnen, Salierstraße, ca. 15 Mio. €. Verpflegungskonzept früh beim Träger erfragen.",
+      "notiz": "Bekannt aus KW 49. Signal: Förderzusage 300.000 € (Bericht 11.11.2026). 45 stationäre Pflegeplätze + 10 Wohnungen Betreutes Wohnen, Salierstraße, ca. 15 Mio. €. Verpflegungskonzept früh beim Träger erfragen.",
       "quelle": "https://pressemeier.de/2026/11/11/300-000-euro-foerderung-fuer-neues-pflegeheim-in-altlussheim/",
       "adresse": "Salierstraße, Altlußheim"
     },
@@ -288,7 +360,7 @@
       "kategorie": "gv",
       "datum": "Eröffnung geplant April 2027",
       "potenzial": "mittel",
-      "notiz": "NEU. Signal: Neubau Pflegeheim, Rohbau fertig (Richtfest März 2026). 90 Einzelzimmer in 6 Wohngruppen, Tagespflege für 15 Gäste, 28 betreute Wohnungen. Gleicher Träger wie das Haus am Rheinbogen – Einkauf eventuell zentral, Küchenkonzept erfragen.",
+      "notiz": "Bekannt aus KW 49. Signal: Neubau Pflegeheim, Rohbau fertig (Richtfest März 2026). 90 Einzelzimmer in 6 Wohngruppen, Tagespflege für 15 Gäste, 28 betreute Wohnungen. Gleicher Träger wie das Haus am Rheinbogen – Einkauf eventuell zentral, Küchenkonzept erfragen.",
       "quelle": "https://www.ev-heimstiftung.de/fileadmin/default/Presse/Pressemeldungen/2026_03_13_Richtfest_Thomashaus.pdf",
       "adresse": "Reiterweg 56, Mannheim"
     },
@@ -300,8 +372,32 @@
       "kategorie": "gv",
       "datum": "Caterer seit Schuljahr 2026/27",
       "potenzial": "mittel",
-      "notiz": "NEU. Betreiberwechsel: Die Mensa des KFG wird seit dem Schuljahr 2026/27 von BVS Catering (Mannheim) betrieben. Mannheimer Schulcaterer als Mehrstandort-Kunde ansprechen.",
+      "notiz": "Bekannt aus KW 49. Betreiberwechsel: Die Mensa des KFG wird seit dem Schuljahr 2026/27 von BVS Catering (Mannheim) betrieben. Mannheimer Schulcaterer als Mehrstandort-Kunde ansprechen.",
       "quelle": "https://www.kfg-mannheim.de/de/nachmittagsangebot/essen/mensa",
+      "adresse": null
+    },
+    {
+      "name": "Pflegeheim Walldorf-Süd (Stadt Walldorf)",
+      "ort": "Walldorf",
+      "teilgebiet": "Rhein-Neckar",
+      "art": "Pflegeheim (Neubau, 100 Plätze)",
+      "kategorie": "gv",
+      "datum": "Fertigstellung 2027 geplant",
+      "potenzial": "mittel",
+      "notiz": "NEU. Signal: EU-Ausschreibung Planung (2023), Fertigstellung 2027 angesetzt. Stand des Baus vor Anruf prüfen; Verpflegungskonzept/Betreiber erfragen.",
+      "quelle": "https://ted.europa.eu/de/notice/773662-2023/pdfs",
+      "adresse": null
+    },
+    {
+      "name": "MVV Energie – 2. Betriebsrestaurant",
+      "ort": "Mannheim",
+      "teilgebiet": "Rhein-Neckar",
+      "art": "Betriebsrestaurant",
+      "kategorie": "gv",
+      "datum": "Datum unklar (Bericht 07.09.2026)",
+      "potenzial": "mittel",
+      "notiz": "NEU. Signal: Küchenplaner Tischer Gastro meldet ein zweites Betriebsrestaurant für MVV in Mannheim. Betreiber/Caterer erfragen.",
+      "quelle": "https://www.tischer.de/betriebsverpflegung",
       "adresse": null
     },
     {
@@ -324,7 +420,7 @@
       "kategorie": "gv",
       "datum": "Lieferstart voraussichtl. 01.08.2026",
       "potenzial": "mittel",
-      "notiz": "NEU. Signal: Vergabebekanntmachungen (TED 391379-2026 und 388416-2026), u. a. Niederfeldschule, Heinrich-Böll-Gymnasium, Erich-Kästner-Schule, Lessingschule, IGS Edigheim, Georgens-Schule, Schloss-Schule. Gewinnende Caterer aus den Bekanntmachungen ermitteln und ansprechen.",
+      "notiz": "Bekannt aus KW 49. Signal: Vergabebekanntmachungen (TED 391379-2026 und 388416-2026), u. a. Niederfeldschule, Heinrich-Böll-Gymnasium, Erich-Kästner-Schule, Lessingschule, IGS Edigheim, Georgens-Schule, Schloss-Schule. Gewinnende Caterer aus den Bekanntmachungen ermitteln und ansprechen.",
       "quelle": "https://ted.europa.eu/de/notice/391379-2026/pdf",
       "adresse": null
     },
@@ -341,18 +437,6 @@
       "adresse": null
     },
     {
-      "name": "Premier Inn City Quadratestadt",
-      "ort": "Mannheim",
-      "teilgebiet": "Rhein-Neckar",
-      "art": "Hotel",
-      "kategorie": "bald",
-      "datum": "Dez. 2026 (voraussichtlich)",
-      "potenzial": "mittel",
-      "notiz": "Bekannt. Weiter für Dezember 2026 gelistet; Haus in T1 auf der Premier-Inn-Seite bereits als neues Hotel geführt.",
-      "quelle": "https://www.neueroeffnung.info/mannheim/premier-inn-hotel-city-quadratestadt",
-      "adresse": null
-    },
-    {
       "name": "Manti Manufaktur",
       "ort": "Heidelberg",
       "teilgebiet": "Rhein-Neckar",
@@ -360,7 +444,7 @@
       "kategorie": "bald",
       "datum": "Q4 2026",
       "potenzial": "mittel",
-      "notiz": "NEU. Health-Food-Restaurant, als Neueröffnung für Q4 2026 gelistet. Genauer Termin und Adresse vor Anruf prüfen.",
+      "notiz": "Bekannt aus KW 49. Health-Food-Restaurant, als Neueröffnung für Q4 2026 gelistet. Genauer Termin und Adresse vor Anruf prüfen.",
       "quelle": "https://www.neueroeffnung.info/heidelberg/manti-manufaktur",
       "adresse": null
     },
@@ -370,9 +454,9 @@
       "teilgebiet": "Rhein-Neckar",
       "art": "Café / Treffpunkt",
       "kategorie": "bald",
-      "datum": "01.12.2026 (morgen)",
-      "potenzial": "hoch",
-      "notiz": "Bekannt aus KW 48. Neustart des Cafe Amo am Marktplatz unter neuer Leitung morgen, 01.12.2026 – heute noch anrufen.",
+      "datum": "Start 01.12.2026 geplant (nicht bestätigt)",
+      "potenzial": "mittel",
+      "notiz": "Bekannt aus KW 48. Start am Marktplatz war für 01.12. geplant; eine Bestätigung wurde nicht gefunden – kurz anrufen.",
       "quelle": "https://www.neueroeffnung.info/weinheim/cafe-amo",
       "adresse": "Marktplatz 4, 69469 Weinheim"
     },
@@ -406,11 +490,11 @@
       "teilgebiet": "Rhein-Neckar",
       "art": "Hotel",
       "kategorie": "bald",
-      "datum": "verschoben, neuer Termin unklar",
-      "potenzial": "gering",
-      "notiz": "Bekannt. Eröffnung (geplant 15.11.) erneut verschoben; Details hinter Bezahlschranke.",
-      "quelle": "https://wnoz.de/nachrichten/weinheim-und-bergstrasse/eroeffnung-des-ibis-budget-in-weinheim-verschiebt-sich-erneut-1174082.html",
-      "adresse": null
+      "datum": "Dez. 2026 (laut Accor)",
+      "potenzial": "mittel",
+      "notiz": "UPDATE: Accor führt das Haus jetzt mit „Eröffnung Dezember 2026“ (Freiburger Str. 42). Frühstücksbuffet, 24 h geöffnet.",
+      "quelle": "https://all.accor.com/hotel/C6R3/index.de.shtml",
+      "adresse": "Freiburger Straße 42, 69469 Weinheim"
     },
     {
       "name": "Landgasthof zum Löwen",
@@ -468,20 +552,56 @@
       "kategorie": "bald",
       "datum": "2029",
       "potenzial": "gering",
-      "notiz": "NEU im Radar. Signal: Hotel-Pipeline, Langfristprojekt am Hockenheimring (zusätzlich zum Motorworld Inn).",
+      "notiz": "Bekannt aus KW 49. Signal: Hotel-Pipeline, Langfristprojekt am Hockenheimring (zusätzlich zum Motorworld Inn).",
       "quelle": "https://www.neueroeffnung.info/hockenheim/themen-und-designhotel-4-sterne-hotel",
       "adresse": null
     },
     {
-      "name": "KFC (Drive-in, B426)",
-      "ort": "Pfungstadt",
-      "teilgebiet": "Bergstraße/Ried",
-      "art": "Systemgastronomie",
+      "name": "Lindbergh Restaurant & Blue Tower (City Airport)",
+      "ort": "Mannheim",
+      "teilgebiet": "Rhein-Neckar",
+      "art": "Restaurant / Eventlocation",
       "kategorie": "bald",
-      "datum": "26.11.2026 geplant (Eröffnung nicht bestätigt)",
-      "potenzial": "mittel",
-      "notiz": "Bekannt. Gebietsrand Nord. Der Termin 26.11. ist vorbei, eine Bestätigung wurde nicht gefunden. Systemgastronomie, meist über Systemlieferanten; Pizza Hut/Taco Bell am selben Standort, Termin offen.",
-      "quelle": null,
+      "datum": "Ziel Dez. 2026 (Termin offen, evtl. 2027)",
+      "potenzial": "hoch",
+      "notiz": "NEU. Kultlocation nach Insolvenz mit neuem Pächter; Ziel: Öffnung im Dezember mit Silvesterparty, ein Portal nennt 2027. Jetzt anrufen, solange Lieferanten gewählt werden.",
+      "quelle": "https://www.mannheim24.de/mannheim/lindbergh-mannheim-konzept-kultlocation-restaurant-cityairport-neueroeffnung-94581075.html",
+      "adresse": null
+    },
+    {
+      "name": "B&B Hotel Mannheim-Hbf (ehem. IntercityHotel)",
+      "ort": "Mannheim",
+      "teilgebiet": "Rhein-Neckar",
+      "art": "Hotel (Frühstück)",
+      "kategorie": "bald",
+      "datum": "1. Halbjahr 2027",
+      "potenzial": "gering",
+      "notiz": "NEU. Signal: Hotel-Pipeline. B&B übernimmt das geschlossene IntercityHotel am Hauptbahnhof aus der Revo-Insolvenz.",
+      "quelle": "https://www.neueroeffnung.info/mannheim/bb-hotel_101",
+      "adresse": null
+    },
+    {
+      "name": "Sonnenofen (Nachfolger Café Saron)",
+      "ort": "Heidelberg",
+      "teilgebiet": "Rhein-Neckar",
+      "art": "Konditorei / Café",
+      "kategorie": "bald",
+      "datum": "Datum unklar",
+      "potenzial": "gering",
+      "notiz": "NEU. Patisserie in der Bergheimer Straße, Nachfolger des Café Saron. Schaufenster noch abgeklebt, Termin offen.",
+      "quelle": "https://www.heidelberg24.de/heidelberg/cafe-restaurant-saron-nachfolger-sonnenofen-bergheimer-strasse-konzept-94419582.html",
+      "adresse": null
+    },
+    {
+      "name": "ipartment Heidelberg",
+      "ort": "Heidelberg",
+      "teilgebiet": "Rhein-Neckar",
+      "art": "Serviced Apartments",
+      "kategorie": "bald",
+      "datum": "2027",
+      "potenzial": "gering",
+      "notiz": "NEU. Signal: Hotel-Pipeline. 119 Serviced Apartments im Heidelberg Innovation Park. Gastronomie-Umfang unklar.",
+      "quelle": "https://www.ahgz.de/hotellerie/news/neueroeffnung-ipartment-kommt-nach-heidelberg-315232",
       "adresse": null
     },
     {
@@ -490,9 +610,9 @@
       "teilgebiet": "Bergstraße/Ried",
       "art": "Restaurant",
       "kategorie": "bald",
-      "datum": "Nov. 2026 (nicht bestätigt)",
+      "datum": "Nov. 2026 (weiterhin nicht bestätigt)",
       "potenzial": "mittel",
-      "notiz": "Bekannt. Der November ist fast vorbei, eine Bestätigung der Eröffnung wurde nicht gefunden – vor Anruf prüfen.",
+      "notiz": "Bekannt. Auch Anfang Dezember keine Bestätigung der Eröffnung gefunden – vor Anruf prüfen.",
       "quelle": null,
       "adresse": null
     },
@@ -516,7 +636,7 @@
       "kategorie": "bald",
       "datum": "2. Novemberwoche 2026 (Eröffnung nicht bestätigt)",
       "potenzial": "hoch",
-      "notiz": "Bekannt. Weiterhin keine Bestätigung der Eröffnung (geplant 2. Novemberwoche) – anrufen und nachfragen. Mo–So 11–23 Uhr geplant.",
+      "notiz": "Bekannt. Weiter keine Bestätigung der Eröffnung (geplant 2. Novemberwoche) – anrufen und nachfragen.",
       "quelle": "https://www.neueroeffnung.info/worms/zum-propeller-restaurant",
       "adresse": "Am Flugplatz, Worms"
     },
@@ -528,7 +648,7 @@
       "kategorie": "bald",
       "datum": "Mitte–Ende Nov. 2026 (vermutlich eröffnet)",
       "potenzial": "gering",
-      "notiz": "Bekannt aus KW 48. Hanna Groebe eröffnet ein Café in der Hafergasse, zunächst Do–Sa geöffnet. Eröffnung sollte erfolgt sein – kurz prüfen.",
+      "notiz": "Bekannt aus KW 48. Hafergasse. Achtung: Datum des Quellartikels unsicher (evtl. älter) – vor Anruf prüfen, ob das Café läuft.",
       "quelle": "https://www.merkurist.de/rheinhessen/gemischt/neues-cafe-eroeffnet-in-der-wormser-innenstadt-art-28191",
       "adresse": "Hafergasse 2a, 67547 Worms"
     },
@@ -545,6 +665,18 @@
       "adresse": null
     },
     {
+      "name": "Seydioğlu Baklava",
+      "ort": "Worms",
+      "teilgebiet": "Worms/Frankenthal",
+      "art": "Konditorei / Café (türkisch)",
+      "kategorie": "bald",
+      "datum": "11.12.2026",
+      "potenzial": "mittel",
+      "notiz": "NEU. Türkische Baklava-Konditorei mit Café, Eröffnung am 11.12.2026 in der Kämmererstraße 2 (laut Eröffnungsportal). Diese Woche anrufen.",
+      "quelle": "https://www.neueroeffnung.info/worms/seydioglu-baklava_1",
+      "adresse": "Kämmererstraße 2, 67547 Worms"
+    },
+    {
       "name": "Weinrefugium (Nachfolger Käsbüro)",
       "ort": "Bad Dürkheim-Seebach",
       "teilgebiet": "Vorderpfalz",
@@ -552,7 +684,7 @@
       "kategorie": "bald",
       "datum": "17.12.2026",
       "potenzial": "hoch",
-      "notiz": "Bekannt aus KW 47. Öffnet am 17.12.2026 in der Schlachthausstraße – in gut zwei Wochen. Jetzt anrufen, solange Sortiment und Lieferanten geplant werden.",
+      "notiz": "Bekannt aus KW 47. Öffnet am 17.12.2026 in der Schlachthausstraße – in zehn Tagen. Letzte Chance vor dem Start.",
       "quelle": "https://xn--ksbro-gra4o.de/",
       "adresse": "Schlachthausstraße 1a, Bad Dürkheim-Seebach"
     },
@@ -575,9 +707,9 @@
       "art": "Café",
       "kategorie": "bald",
       "datum": "Dez. 2026",
-      "potenzial": "mittel",
-      "notiz": "Signal: Stellenanzeige. Stand aus KW 46 unverändert.",
-      "quelle": null,
+      "potenzial": "hoch",
+      "notiz": "UPDATE – Signal: Stellenanzeige „Neueröffnung unseres Cafés im Dezember“, Küchenchef/Koch gesucht, der das Küchenkonzept mitgestaltet. Küche wird gerade aufgebaut.",
+      "quelle": "https://de.indeed.com/q-mamas-speyer-gastro-jobs.html",
       "adresse": null
     },
     {
@@ -600,9 +732,21 @@
       "kategorie": "bald",
       "datum": "23.01.2027",
       "potenzial": "gering",
-      "notiz": "NEU. Café im Therapiezentrum Eichholz geplant. Kleiner Betrieb, aber frühzeitiger Kontakt möglich.",
+      "notiz": "Bekannt aus KW 49. Café im Therapiezentrum Eichholz geplant. Kleiner Betrieb, aber frühzeitiger Kontakt möglich.",
       "quelle": "https://www.neueroeffnung.info/neustadt-an-der-weinstrasse/cafe-papi-llon",
       "adresse": "Lindenstraße 25, Neustadt an der Weinstraße"
+    },
+    {
+      "name": "Gaststätte Paradies am See",
+      "ort": "Speyer",
+      "teilgebiet": "Vorderpfalz",
+      "art": "Gaststätte",
+      "kategorie": "bald",
+      "datum": "Q3 2027",
+      "potenzial": "gering",
+      "notiz": "NEU. Am Rubsamenwühl; in einer Eröffnungsliste für Q3 2027 geführt. Betreiber unbekannt – Langfrist-Kontakt.",
+      "quelle": null,
+      "adresse": "Am Rubsamenwühl 31, 67346 Speyer"
     }
   ]
 }
